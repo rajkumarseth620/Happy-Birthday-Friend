@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday Khushi ❤️</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!--=============================
+        LOADER
+    ==============================-->
+
+    <div id="loader">
+        <div class="loader-heart"></div>
+        <h2>Loading Wish...</h2>
+    </div>
+
+    <!--=============================
+        ANIMATED BACKGROUND
+    ==============================-->
+
+    <div class="background">
+
+        <div class="gradient"></div>
+
+        <div class="stars"></div>
+
+        <div class="particles"></div>
+
+        <div id="hearts-container"></div>
+
+        <div id="roses-container"></div>
+
+    </div>
+
+    <!--=============================
+        MUSIC
+    ==============================-->
+
+    <!-- <audio id="birthdayMusic" loop>
+        <source src="music/happy-birthday.mp3" type="audio/mpeg">
+    </audio> -->
+
+    <!-- <button id="music-btn">
+        <i class="fa-solid fa-music"></i>
+    </button> -->
+
+    <!--=============================
+        HERO SECTION
+    ==============================-->
+
+    <section class="hero">
+
+        <div class="glass-card">
+
+            <span class="love-icon">
+                ❤️
+            </span>
+
+            <h2 class="subtitle">
+                To The Most Beautiful Girl
+            </h2>
+
+            <h1 class="title">
+                HAPPY
+                <br>
+                BIRTHDAY
+                <br>
+                KHUSHI
+            </h1>
+
+            <p class="description">
+
+                Every Moment With You Is A Beautiful Memory.
+                Today Is Your Day, And I Hope Your Smile Shines
+                Brighter Than Every Star In The Sky.
+
+            </p>
+
+            <button id="giftButton">
+
+                Open Your Surprise
+
+                <i class="fa-solid fa-gift"></i>
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!--=============================
+        FLOATING BALLOONS
+    ==============================-->
+
+    <div class="balloons">
+
+        <div class="balloon red"></div>
+
+        <div class="balloon white"></div>
+
+        <div class="balloon pink"></div>
+
+        <div class="balloon heart"></div>
+
+    </div>
+
+    <!--=============================
+        3D CAKE
+    ==============================-->
+
+    <section class="cake-section">
+
+        <h2 class="cake-title">
+            🎂 Make A Wish 🎂
+        </h2>
+
+        <div class="cake">
+
+            <div class="plate"></div>
+
+            <div class="cake-bottom"></div>
+
+            <div class="cake-middle"></div>
+
+            <div class="cake-top"></div>
+
+            <div class="icing"></div>
+
+            <div class="drip d1"></div>
+            <div class="drip d2"></div>
+            <div class="drip d3"></div>
+            <div class="drip d4"></div>
+
+            <div class="cherry c1"></div>
+            <div class="cherry c2"></div>
+            <div class="cherry c3"></div>
+
+            <div class="candle">
+                <div class="flame"></div>
+            </div>
+
+        </div>
+
+    </section>
+
+    </div>
+
+    </section>
+
+    <!--=============================
+        GIFT BOX
+    ==============================-->
+
+    <section class="gift-section">
+
+        <div class="gift-box" id="giftBox">
+
+            <div class="lid"></div>
+
+            <div class="box"></div>
+
+        </div>
+
+    </section>
+
+    <!--=============================
+        LOVE LETTER
+    ==============================-->
+
+    <div id="letterSection" class="popup hidden">
+
+        <div class="letter">
+
+            <h2>💌 Dear Khushi</h2>
+
+            <p id="letterText">
+                Happy Birthday ❤️
+                <br><br>
+                May Your Year Be Filled With Happiness, Success, And Countless Beautiful Memories.
+                <br><br>
+                Wishing You Endless Happiness, Success And Love.
+            </p>
+
+            <button id="closeLetter">Close</button>
+
+        </div>
+
+    </div>
+    <!--=============================
+        PHOTO GALLERY
+    ==============================-->
+
+    <!-- <section class="gallery">
+
+        <h2>
+
+            Beautiful Memories 📸
+
+        </h2>
+
+        <div class="gallery-grid">
+
+            <div class="photo">
+
+                <img src="images/khushi.jpg">
+
+            </div>
+
+            <div class="photo">
+
+                <img src="images/heart.png">
+
+            </div>
+
+            <div class="photo">
+
+                <img src="images/rose.png">
+
+            </div>
+
+            <div class="photo">
+
+                <img src="images/cake.png">
+
+            </div>
+
+        </div>
+
+    </section> -->
+
+    <!--=============================
+        COUNTDOWN
+    ==============================-->
+
+    <section class="countdown">
+
+        <h2>
+
+            Time Of Celebration
+
+        </h2>
+
+        <div class="timer">
+
+            <div>
+
+                <span id="days">00</span>
+
+                <small>Days</small>
+
+            </div>
+
+            <div>
+
+                <span id="hours">00</span>
+
+                <small>Hours</small>
+
+            </div>
+
+            <div>
+
+                <span id="minutes">00</span>
+
+                <small>Minutes</small>
+
+            </div>
+
+            <div>
+
+                <span id="seconds">00</span>
+
+                <small>Seconds</small>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--=============================
+        CONFETTI
+    ==============================-->
+
+    <canvas id="confetti"></canvas>
+
+    <!--=============================
+        CURSOR GLOW
+    ==============================-->
+
+    <div id="cursor-glow"></div>
+
+    <!--=============================
+        FINAL MESSAGE
+==============================-->
+
+    <section class="final-message">
+
+        <div class="final-card">
+
+            <h2>❤️ Thank You For Being You ❤️</h2>
+
+            <p>
+
+                "May Your Smile Always Stay As Beautiful
+                As It Is Today."
+
+            </p>
+
+            <h3>
+
+                🎂 Happy Birthday, Khushi 🎂
+
+            </h3>
+
+            <span>
+
+                — Made With ❤️ By Raj
+
+            </span>
+
+        </div>
+
+    </section>
+
+    <!--=============================
+        FOOTER
+    ==============================-->
+
+    <footer>
+
+        <h2>
+
+            ❤️ Once Again Happy BirthDay Khushi ❤️
+
+        </h2>
+
+        <p>
+
+            Enjoy Your Special Day
+
+        </p>
+
+    </footer>
+
+    <!--=============================
+        JAVASCRIPT
+    ==============================-->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
