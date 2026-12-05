@@ -1,521 +1,446 @@
-/*=========================================================
-            HAPPY BIRTHDAY KHUSHI ❤️
-                SCRIPT.JS PART - 1
-=========================================================*/
+/* =========================================
+   HAPPY BIRTHDAY ANISHA ❤️
+   COMPLETE WORKING JAVASCRIPT
+========================================= */
 
+document.addEventListener("DOMContentLoaded", () => {
 
-// =========================================
-// LOADER
-// =========================================
+    // =====================================
+    // ELEMENTS
+    // =====================================
 
-window.addEventListener("load", () => {
+    const loader = document.getElementById("loader");
 
-    setTimeout(() => {
+    const heartContainer =
+        document.getElementById("hearts-container");
 
-        const loader = document.getElementById("loader");
+    const roseContainer =
+        document.getElementById("roses-container");
 
-        loader.style.opacity = "0";
+    const particles =
+        document.querySelector(".particles");
 
-        loader.style.visibility = "hidden";
+    const giftButton =
+        document.getElementById("giftButton");
 
-    }, 2000);
+    const giftBox =
+        document.getElementById("giftBox");
 
-});
+    const letter =
+        document.getElementById("letterSection");
 
+    const closeButton =
+        document.getElementById("closeLetter");
 
-// =========================================
-// MUSIC BUTTON
-// =========================================
+    const cursor =
+        document.getElementById("cursor-glow");
 
-// const music = document.getElementById("birthdayMusic");
+    const title =
+        document.querySelector(".title");
 
-// const musicBtn = document.getElementById("music-btn");
 
-// let musicPlaying = false;
+    // =====================================
+    // LOADER
+    // =====================================
 
-// musicBtn.addEventListener("click", () => {
+    function hideLoader() {
 
-//     if (!musicPlaying) {
-
-//         music.play();
-
-//         musicBtn.innerHTML =
-//             '<i class="fa-solid fa-pause"></i>';
-
-//         musicPlaying = true;
-
-//     }
-
-//     else {
-
-//         music.pause();
-
-//         musicBtn.innerHTML =
-//             '<i class="fa-solid fa-music"></i>';
-
-//         musicPlaying = false;
-
-//     }
-
-// });
-
-
-// =========================================
-// FLOATING HEARTS ❤️
-// =========================================
-
-const heartContainer =
-    document.getElementById("hearts-container");
-
-function createHeart() {
-
-    const heart = document.createElement("div");
-
-    heart.className = "heart";
-
-    heart.innerHTML = "❤";
-
-    heart.style.left =
-        Math.random() * 100 + "%";
-
-    heart.style.fontSize =
-        (20 + Math.random() * 30) + "px";
-
-    heart.style.animationDuration =
-        (5 + Math.random() * 6) + "s";
-
-    heart.style.opacity =
-        Math.random();
-
-    heartContainer.appendChild(heart);
-
-    setTimeout(() => {
-
-        heart.remove();
-
-    }, 10000);
-
-}
-
-setInterval(createHeart, 300);
-
-
-// =========================================
-// FLOATING ROSES 🌹
-// =========================================
-
-const roseContainer =
-    document.getElementById("roses-container");
-
-function createRose() {
-
-    const rose = document.createElement("div");
-
-    rose.className = "rose";
-
-    rose.innerHTML = "🌹";
-
-    rose.style.left = Math.random() * 100 + "%";
-
-    rose.style.fontSize =
-        (30 + Math.random() * 30) + "px";
-
-    rose.style.animationDuration =
-        (7 + Math.random() * 6) + "s";
-
-    roseContainer.appendChild(rose);
-
-    setTimeout(() => {
-
-        rose.remove();
-
-    }, 13000);
-
-}
-
-setInterval(createRose, 1800);
-
-
-// =========================================
-// PARTICLES
-// =========================================
-
-const particles = document.querySelector(".particles");
-
-for (let i = 0; i < 100; i++) {
-
-    const p = document.createElement("span");
-
-    p.style.left = Math.random() * 100 + "%";
-
-    p.style.animationDuration =
-        (6 + Math.random() * 8) + "s";
-
-    p.style.animationDelay =
-        Math.random() * 5 + "s";
-
-    particles.appendChild(p);
-
-}
-
-
-// =========================================
-// CURSOR GLOW
-// =========================================
-
-const cursor =
-    document.getElementById("cursor-glow");
-
-document.addEventListener("mousemove", (e) => {
-
-    cursor.style.left = e.clientX + "px";
-
-    cursor.style.top = e.clientY + "px";
-
-});
-
-
-// =========================================
-// GIFT BOX OPEN
-// =========================================
-
-const giftBox =
-    document.getElementById("giftBox");
-
-const letter =
-    document.getElementById("letterSection");
-
-giftBox.addEventListener("click", () => {
-
-    // Open the gift only once
-    giftBox.classList.add("open");
-
-    // Show popup after opening animation
-    setTimeout(() => {
-
-        letter.classList.remove("hidden");
-
-    }, 800);
-
-});
-
-
-// =========================================
-// BUTTON OPEN
-// =========================================
-
-const btn =
-    document.getElementById("giftButton");
-
-btn.addEventListener("click", () => {
-
-    giftBox.scrollIntoView({
-
-        behavior: "smooth"
-
-    });
-
-});
-
-
-// =========================================
-// TITLE ANIMATION
-// =========================================
-
-const title =
-    document.querySelector(".title");
-
-setInterval(() => {
-
-    title.style.transform =
-        "scale(1.03)";
-
-    setTimeout(() => {
-
-        title.style.transform =
-            "scale(1)";
-
-    }, 400);
-
-}, 2500);
-
-
-// =========================================
-// BALLOON RANDOM MOVEMENT
-// =========================================
-
-const balloons =
-    document.querySelectorAll(".balloon");
-
-balloons.forEach(balloon => {
-
-    setInterval(() => {
-
-        const x =
-            (Math.random() * 10) - 5;
-
-        balloon.style.transform =
-            `translateX(${x}px)`;
-
-    }, 2500);
-
-});
-
-
-// =========================================
-// CONSOLE MESSAGE ❤️
-// =========================================
-
-console.log(
-    "❤️ Happy Birthday Khushi ❤️"
-);
-
-/*=========================================================
-            HAPPY BIRTHDAY KHUSHI ❤️
-                SCRIPT.JS PART - 2
-=========================================================*/
-
-
-// =========================================
-// LOVE LETTER ANIMATION
-// =========================================
-
-
-
-// =========================================le
-// COUNTDOWN
-// =========================================
-
-const birthday = new Date();
-
-birthday.setHours(23, 59, 59, 999);
-
-function updateCountdown() {
-
-    const now = new Date();
-
-    const diff = birthday - now;
-
-    if (diff <= 0) {
-
-        document.getElementById("days").innerText = "00";
-        document.getElementById("hours").innerText = "00";
-        document.getElementById("minutes").innerText = "00";
-        document.getElementById("seconds").innerText = "00";
-
-        return;
+        if (loader) {
+            loader.classList.add("hide");
+        }
 
     }
 
-    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+    // Hide after page initialization.
+    setTimeout(hideLoader, 1200);
 
-    const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    // Extra safety: never leave the loader stuck.
+    window.addEventListener("load", hideLoader);
 
-    const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
-
-    const seconds = Math.floor((diff % (1000 * 60)) / 1000);
-
-    document.getElementById("days").innerText =
-        String(days).padStart(2, "0");
-
-    document.getElementById("hours").innerText =
-        String(hours).padStart(2, "0");
-
-    document.getElementById("minutes").innerText =
-        String(minutes).padStart(2, "0");
-
-    document.getElementById("seconds").innerText =
-        String(seconds).padStart(2, "0");
-
-}
-
-setInterval(updateCountdown, 1000);
-
-updateCountdown();
+    // Final fallback.
+    setTimeout(hideLoader, 4000);
 
 
-// =========================================
-// HEART BURST
-// =========================================
+    // =====================================
+    // FLOATING HEARTS
+    // =====================================
 
-function heartBurst(x, y) {
+    function createHeart() {
 
-    for (let i = 0; i < 18; i++) {
+        if (!heartContainer) return;
 
-        const h = document.createElement("div");
+        const heart = document.createElement("div");
 
-        h.innerHTML = "❤️";
+        heart.className = "floating-heart";
+        heart.innerHTML = "❤";
 
-        h.style.position = "fixed";
+        heart.style.left =
+            Math.random() * 100 + "%";
 
-        h.style.left = x + "px";
+        heart.style.fontSize =
+            (18 + Math.random() * 25) + "px";
 
-        h.style.top = y + "px";
+        heart.style.animationDuration =
+            (7 + Math.random() * 5) + "s";
 
-        h.style.pointerEvents = "none";
+        heart.style.opacity =
+            Math.random() * 0.6 + 0.3;
 
-        h.style.fontSize = (18 + Math.random() * 18) + "px";
+        heartContainer.appendChild(heart);
 
-        h.style.zIndex = "9999";
+        setTimeout(() => heart.remove(), 13000);
 
-        document.body.appendChild(h);
+    }
 
-        const angle = Math.random() * Math.PI * 2;
-        const distance = 80 + Math.random() * 120;
+    setInterval(createHeart, 650);
 
-        h.animate([
 
-            {
-                transform: "translate(0,0) scale(1)",
-                opacity: 1
-            },
+    // =====================================
+    // FLOATING ROSES
+    // =====================================
 
-            {
-                transform: `translate(${Math.cos(angle) * distance}px,${Math.sin(angle) * distance}px) scale(0.2)`,
-                opacity: 0
-            }
+    function createRose() {
 
-        ], {
+        if (!roseContainer) return;
 
-            duration: 1800,
-            easing: "ease-out"
+        const rose = document.createElement("div");
+
+        rose.className = "floating-rose";
+        rose.innerHTML = "🌹";
+
+        rose.style.left =
+            Math.random() * 100 + "%";
+
+        rose.style.fontSize =
+            (25 + Math.random() * 25) + "px";
+
+        rose.style.animationDuration =
+            (9 + Math.random() * 5) + "s";
+
+        roseContainer.appendChild(rose);
+
+        setTimeout(() => rose.remove(), 15000);
+
+    }
+
+    setInterval(createRose, 2200);
+
+
+    // =====================================
+    // PARTICLES
+    // =====================================
+
+    if (particles) {
+
+        for (let i = 0; i < 65; i++) {
+
+            const particle = document.createElement("span");
+
+            particle.style.left =
+                Math.random() * 100 + "%";
+
+            particle.style.animationDuration =
+                (7 + Math.random() * 8) + "s";
+
+            particle.style.animationDelay =
+                Math.random() * 8 + "s";
+
+            particles.appendChild(particle);
+
+        }
+
+    }
+
+
+    // =====================================
+    // CURSOR GLOW
+    // =====================================
+
+    if (cursor && window.matchMedia("(pointer: fine)").matches) {
+
+        document.addEventListener("mousemove", (event) => {
+
+            cursor.style.left = event.clientX + "px";
+            cursor.style.top = event.clientY + "px";
 
         });
 
-        setTimeout(() => h.remove(), 1800);
+    }
+
+
+    // =====================================
+    // SMOOTH SCROLL TO GIFT BOX
+    // =====================================
+
+    if (giftButton && giftBox) {
+
+        giftButton.addEventListener("click", () => {
+
+            const boxPosition =
+                giftBox.getBoundingClientRect().top +
+                window.scrollY;
+
+            const scrollPosition =
+                boxPosition -
+                (window.innerHeight / 2) +
+                (giftBox.offsetHeight / 2);
+
+            window.scrollTo({
+                top: Math.max(0, scrollPosition),
+                behavior: "smooth"
+            });
+
+        });
 
     }
 
-}
 
-giftBox.addEventListener("click", (e) => {
+    // =====================================
+    // GIFT BOX OPEN
+    // =====================================
 
-    const rect = giftBox.getBoundingClientRect();
+    let giftOpened = false;
 
-    heartBurst(
-        rect.left + rect.width / 2,
-        rect.top + rect.height / 2
-    );
+    if (giftBox && letter) {
 
-});
+        giftBox.addEventListener("click", () => {
+
+            if (giftOpened) return;
+
+            giftOpened = true;
+
+            giftBox.classList.add("open");
+
+            createHeartBurst();
+
+            setTimeout(() => {
+
+                letter.classList.remove("hidden");
+
+            }, 800);
+
+        });
+
+    }
 
 
-// =========================================
-// AUTO HEART RAIN
-// =========================================
+    // =====================================
+    // CLOSE BIRTHDAY LETTER
+    // =====================================
 
-setInterval(() => {
+    function closeLetter() {
 
-    const h = document.createElement("div");
-
-    h.innerHTML = "💖";
-
-    h.style.position = "fixed";
-
-    h.style.left = Math.random() * window.innerWidth + "px";
-
-    h.style.top = "-50px";
-
-    h.style.fontSize = (18 + Math.random() * 25) + "px";
-
-    h.style.pointerEvents = "none";
-
-    h.style.zIndex = "999";
-
-    document.body.appendChild(h);
-
-    h.animate([
-
-        {
-            transform: "translateY(0) rotate(0deg)",
-            opacity: 1
-        },
-
-        {
-            transform: `translateY(${window.innerHeight + 100}px) rotate(360deg)`,
-            opacity: 0
+        if (letter) {
+            letter.classList.add("hidden");
         }
 
-    ], {
+    }
 
-        duration: 5000 + Math.random() * 2000,
-        easing: "linear"
+    if (closeButton) {
+
+        closeButton.addEventListener("click", closeLetter);
+
+    }
+
+    if (letter) {
+
+        letter.addEventListener("click", (event) => {
+
+            if (event.target === letter) {
+                closeLetter();
+            }
+
+        });
+
+    }
+
+    document.addEventListener("keydown", (event) => {
+
+        if (event.key === "Escape") {
+            closeLetter();
+        }
 
     });
 
-    setTimeout(() => h.remove(), 7000);
 
-}, 700);
+    // =====================================
+    // HEART BURST
+    // =====================================
 
+    function createHeartBurst() {
 
-// =========================================
-// BUTTON RIPPLE
-// =========================================
+        if (!giftBox) return;
 
+        const rect = giftBox.getBoundingClientRect();
 
+        const centerX =
+            rect.left + rect.width / 2;
 
-// =========================================
-// CAKE GLOW EFFECT
-// =========================================
+        const centerY =
+            rect.top + rect.height / 2;
 
-const cake = document.querySelector(".cake");
+        for (let i = 0; i < 18; i++) {
 
-if (cake) {
+            const heart = document.createElement("div");
 
-    setInterval(() => {
+            heart.className = "burst-heart";
+            heart.innerHTML = "❤️";
 
-        cake.style.filter =
-            "drop-shadow(0 0 25px rgba(255,255,255,.5)) drop-shadow(0 0 50px rgba(255,0,80,.6))";
+            heart.style.left = centerX + "px";
+            heart.style.top = centerY + "px";
 
-        setTimeout(() => {
+            const x = (Math.random() - 0.5) * 250;
+            const y = (Math.random() - 0.5) * 250;
 
-            cake.style.filter = "";
+            heart.style.setProperty("--x", x + "px");
+            heart.style.setProperty("--y", y + "px");
 
-        }, 900);
+            heart.style.fontSize =
+                (15 + Math.random() * 20) + "px";
 
-    }, 2500);
+            document.body.appendChild(heart);
 
-}
+            setTimeout(() => heart.remove(), 1600);
 
-
-// =========================================
-// RANDOM TITLE COLOR GLOW
-// =========================================
-
-const colors = [
-    "#ffffff",
-    "#ff4d6d",
-    "#ff8fab",
-    "#ffd6de"
-];
-
-setInterval(() => {
-
-    title.style.textShadow =
-        `0 0 20px ${colors[Math.floor(Math.random() * colors.length)]}`;
-
-}, 1800);
-
-
-// =========================================
-// HAPPY BIRTHDAY MESSAGE
-// =========================================
-
-setTimeout(() => {
-
-    console.log("🎂 Happy Birthday Khushi ❤️");
-    console.log("May your life always be filled with love, happiness and success!");
-
-}, 3000);
-
-const closeBtn = document.getElementById("closeLetter");
-
-if (closeBtn) {
-
-    closeBtn.onclick = () => {
-
-        letter.classList.add("hidden");
+        }
 
     }
 
-}
+
+    // =====================================
+    // COUNTDOWN
+    // BIRTHDAY: 7 DECEMBER
+    // =====================================
+
+    const daysElement = document.getElementById("days");
+    const hoursElement = document.getElementById("hours");
+    const minutesElement = document.getElementById("minutes");
+    const secondsElement = document.getElementById("seconds");
+
+    function getNextBirthday() {
+
+        const now = new Date();
+
+        let year = now.getFullYear();
+
+        let target = new Date(
+            year,
+            11,
+            7,
+            23,
+            59,
+            59
+        );
+
+        if (now > target) {
+
+            target = new Date(
+                year + 1,
+                11,
+                7,
+                23,
+                59,
+                59
+            );
+
+        }
+
+        return target;
+
+    }
+
+    const birthday = getNextBirthday();
+
+    function updateCountdown() {
+
+        const now = new Date();
+
+        const difference = birthday - now;
+
+        if (difference <= 0) {
+
+            if (daysElement) daysElement.textContent = "00";
+            if (hoursElement) hoursElement.textContent = "00";
+            if (minutesElement) minutesElement.textContent = "00";
+            if (secondsElement) secondsElement.textContent = "00";
+
+            return;
+
+        }
+
+        const days = Math.floor(
+            difference / (1000 * 60 * 60 * 24)
+        );
+
+        const hours = Math.floor(
+            (difference / (1000 * 60 * 60)) % 24
+        );
+
+        const minutes = Math.floor(
+            (difference / (1000 * 60)) % 60
+        );
+
+        const seconds = Math.floor(
+            (difference / 1000) % 60
+        );
+
+        if (daysElement) {
+            daysElement.textContent =
+                String(days).padStart(2, "0");
+        }
+
+        if (hoursElement) {
+            hoursElement.textContent =
+                String(hours).padStart(2, "0");
+        }
+
+        if (minutesElement) {
+            minutesElement.textContent =
+                String(minutes).padStart(2, "0");
+        }
+
+        if (secondsElement) {
+            secondsElement.textContent =
+                String(seconds).padStart(2, "0");
+        }
+
+    }
+
+    updateCountdown();
+
+    setInterval(updateCountdown, 1000);
+
+
+    // =====================================
+    // RANDOM TITLE GLOW
+    // =====================================
+
+    if (title) {
+
+        const colors = [
+            "#ffffff",
+            "#ff4d6d",
+            "#ff8fab",
+            "#ffd6de"
+        ];
+
+        setInterval(() => {
+
+            const randomColor =
+                colors[Math.floor(Math.random() * colors.length)];
+
+            title.style.filter =
+                `drop-shadow(0 0 15px ${randomColor})`;
+
+        }, 2000);
+
+    }
+
+
+    // =====================================
+    // CONSOLE MESSAGE
+    // =====================================
+
+    console.log("❤️ Happy Birthday Anisha ❤️");
+
+});
